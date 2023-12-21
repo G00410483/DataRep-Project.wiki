@@ -1,14 +1,14 @@
 ## Main Navigation
 The web page features a navigation bar at the top of the page, which allows you to access different sections of the application:
 
-### Home: Click on "HOME" to return to the main content section.
-### Add: Hover over "ADD" to reveal a dropdown menu with two options:
+Home: Click on "HOME" to return to the main content section.
+Add: Hover over "ADD" to reveal a dropdown menu with two options:
 > "SCOOTER": Click to create a new electric scooter entry.
 > "ORDER": Click to place an order for an electric scooter.
-### Display: Hover over "DISPLAY" to reveal a dropdown menu with two options:
+Display: Hover over "DISPLAY" to reveal a dropdown menu with two options:
 > "SCOOTER": Click to view and read information about electric scooters.
 > "ORDERLIST": Click to view a list of orders placed.
-### Analyze: Click on "ANALYZE" to access the dashboard for analyzing scooter-related data.
+Analyze: Click on "ANALYZE" to access the dashboard for analyzing scooter-related data.
 
 ## Carousel
 Below the navigation bar, you'll find a carousel featuring images. These images can be updated by modifying the carouselImages array imported from the carouselImages module. The carousel automatically cycles through these images.
