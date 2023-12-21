@@ -1,4 +1,4 @@
-## Editing Product Details:
+## Editing Product Details
 Once you are on the "Edit" page, you can edit the details of the product using the provided form. The following product details can be edited:
 
 > Name: Edit the name or title of the product.
@@ -13,7 +13,7 @@ Once you are on the "Edit" page, you can edit the details of the product using t
 
 > Description: Edit the description or details of the product.
 
-## Updating Product Details:
+## Updating Product Details
 To update the product details, follow these steps:
 
 > Make the desired edits to the product details using the input fields provided in the form.
