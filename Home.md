@@ -13,7 +13,7 @@ Analyze: Click on "ANALYZE" to access the dashboard for analyzing scooter-relate
 ## Carousel
 Below the navigation bar, you'll find a carousel featuring images. These images can be updated by modifying the carouselImages array imported from the carouselImages module. The carousel automatically cycles through these images.
 
-### Components are imported and rendered when you click on the corresponding links in the navigation bar. Here are the components:
+Components are imported and rendered when you click on the corresponding links in the navigation bar. Here are the components:
 > Create: Used for adding new scooter entries.
 > Read: Used for viewing scooter information.
 > Edit: Not shown in the code but likely used for editing scooter entries.
