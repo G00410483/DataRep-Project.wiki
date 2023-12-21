@@ -1,7 +1,7 @@
 ## Dashboard Overview:
 Once you are on the "Dashboard" page, you will see an overview of important information and statistics related to the scooter products available in your application.
 
-## Dashboard Metrics:
+## Dashboard Metrics
 Here are the key metrics and information displayed on the "Dashboard" page:
 
 > Total Scooters Available: This card displays the total quantity of scooters available, along with the number of different scooter types or models.
@@ -16,11 +16,11 @@ Here are the key metrics and information displayed on the "Dashboard" page:
 
 > Recently Added Scooters: This card lists the titles of the most recently added scooters.
 
-## Data Refresh:
+## Data Refresh
 The data displayed on the "Dashboard" page is fetched from the server when the component mounts using the useEffect hook. The data is automatically refreshed when you access the page or if there are updates to the scooter inventory.
 
-## Data Source:
+## Data Source
 The data displayed on the "Dashboard" page is retrieved from the server using Axios and is based on the data stored in your application's database.
 
-## Customization:
+## Customization
 You can customize the "Dashboard" page to display additional metrics or information based on your application's requirements. This example provides a basic template that you can expand upon.
