@@ -25,8 +25,5 @@ You have the option to delete individual orders from the list. To delete an orde
 ## Refreshing the List:
 After deleting an order, the table will automatically refresh to reflect the updated list of orders. The deleted order will no longer be displayed.
 
-## Error Handling:
-If there are any errors during the order deletion process, such as network issues or server errors, errors will be logged to the console. However, there may not be a user-friendly error message displayed in this code. You may consider enhancing error handling to provide more user-friendly feedback in your application.
-
 ## Order Date Formatting:
 The "Order Date" column displays the date and time when each order was placed. The date is formatted using JavaScript's toLocaleString() method to make it more readable.
